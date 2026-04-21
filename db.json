@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    {
+      "task": "sripal",
+      "description": "qwertty",
+      "id": "u9OHq2LJQxw"
+    },
+    {
+      "task": "Complete reading a book",
+      "description": "Read a good book which will improve your communication\n",
+      "id": "k6E8iYjpWXc"
+    },
+    {
+      "task": "RCB",
+      "description": "2026 CHAMPIONS",
+      "id": "JYLtvLlqPUU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
